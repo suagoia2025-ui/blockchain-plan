@@ -1,0 +1,22 @@
+/**
+ * Ajustes globales del tema (complementan el default de VitePress).
+ */
+
+:root {
+  --vp-c-brand-1: #2dd4a8;
+  --vp-c-brand-2: #14b8a6;
+  --vp-c-brand-3: #0d9488;
+}
+
+.vp-doc .custom-block {
+  border-radius: 10px;
+}
+
+/* Contenedor de grafo / mindmap */
+.interactive-frame {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--vp-c-bg-soft);
+  min-height: 320px;
+}

@@ -1,0 +1,11 @@
+[
+  { "data": { "id": "n1", "label": "Blockchain" } },
+  { "data": { "id": "n2", "label": "Consenso" } },
+  { "data": { "id": "n3", "label": "Smart contracts" } },
+  { "data": { "id": "n4", "label": "Web3 / dApps" } },
+  { "data": { "id": "n5", "label": "IA + cadena" } },
+  { "data": { "id": "e1", "source": "n1", "target": "n2" } },
+  { "data": { "id": "e2", "source": "n1", "target": "n3" } },
+  { "data": { "id": "e3", "source": "n3", "target": "n4" } },
+  { "data": { "id": "e4", "source": "n4", "target": "n5" } }
+]

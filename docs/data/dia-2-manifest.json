@@ -1,0 +1,329 @@
+{
+  "title": "Día 2 — Hilo conductor (capturas de más antigua a más reciente)",
+  "sections": [
+    {
+      "id": "contexto",
+      "label": "Contexto y marco",
+      "slides": [
+        {
+          "id": "d2-01",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 7.38.29 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%207.38.29%E2%80%AFp.m..png",
+          "title": "Entorno tech: cinco hechos",
+          "created": "2026-04-14 19:38:34",
+          "summary": "Cinco hechos sobre el entorno tech: la IA no te sustituye pero quien la domine mejor sí te ventaja; hay que seguir aprendiendo; no hace falta tirar el stack Web2 de golpe; la evolución natural del perfil técnico hacia Web3 y el hueco de mercado (millones de devs Web2 frente a decenas de miles en Web3). Cita: no dejes de ser dev Web2, expande el stack hacia donde va el futuro."
+        },
+        {
+          "id": "d2-02",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.04.43 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.04.43%E2%80%AFp.m..png",
+          "title": "IA tradicional vs IA + cadena",
+          "created": "2026-04-14 20:04:48",
+          "summary": "Comparativa «¿en qué aplicaciones trabajaré en Web3?»: la IA tradicional actual (opacidad, sin trazabilidad, cajas negras, datos cerrados) frente a IA + blockchain (transparencia, trazabilidad, reglas inmutables, datos verificables y sistemas auditables por diseño)."
+        },
+        {
+          "id": "d2-03",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.05.49 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.05.49%E2%80%AFp.m..png",
+          "title": "CodeCrypto × UEMC",
+          "created": "2026-04-14 20:05:54",
+          "summary": "Alianza CodeCrypto y Universidad Europea Miguel de Cervantes (UEMC): formación conjunta y comunidad de aula (híbrida). Marco de «actualización técnica» para perfiles que combinan blockchain e IA."
+        }
+      ]
+    },
+    {
+      "id": "casos",
+      "label": "Casos sectoriales",
+      "slides": [
+        {
+          "id": "d2-04",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.12.08 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.12.08%E2%80%AFp.m..png",
+          "title": "ONG — portada",
+          "created": "2026-04-14 20:12:14",
+          "summary": "Portada del bloque Blockchain y ONG: aplicación de cadena a transparencia en el tercer sector y cooperación internacional."
+        },
+        {
+          "id": "d2-05",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.12.39 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.12.39%E2%80%AFp.m..png",
+          "title": "ONG — AidChain y transparencia",
+          "created": "2026-04-14 20:12:45",
+          "summary": "ONG: problema de centralización (ayuda humanitaria con fricción, corrupción y falta de supervisión) frente a solución descentralizada con AidChain: contratos inteligentes para donaciones, trazabilidad extremo a extremo y foco en transparencia."
+        },
+        {
+          "id": "d2-06",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.17.45 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.17.45%E2%80%AFp.m..png",
+          "title": "Prótesis — pasaporte digital",
+          "created": "2026-04-14 20:17:51",
+          "summary": "Implantes y prótesis: problema (papeles, hospitales distintos, difícil verificar origen) frente a «pasaporte de implante» digital: historial inmutable, acceso del paciente y de médicos autorizados, menos riesgo y mejor continuidad asistencial."
+        },
+        {
+          "id": "d2-07",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.21.19 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.21.19%E2%80%AFp.m..png",
+          "title": "Automoción — portada",
+          "created": "2026-04-14 20:21:25",
+          "summary": "Portada Blockchain y automoción: trazabilidad del vehículo, datos del taller y relación fabricante-propietario."
+        },
+        {
+          "id": "d2-08",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.21.30 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.21.30%E2%80%AFp.m..png",
+          "title": "Renault — libro en cadena",
+          "created": "2026-04-14 20:21:36",
+          "summary": "Automoción: la ITV y datos oficiales existen, pero accidentes y mantenimiento no quedan registrados de forma fiable (afecta reventa). Caso Renault (2015): libro de mantenimiento en cadena, canal fabricante–propietario y trazabilidad hasta el desguace."
+        },
+        {
+          "id": "d2-09",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.25.26 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.25.26%E2%80%AFp.m..png",
+          "title": "Alimentación — portada",
+          "created": "2026-04-14 20:25:32",
+          "summary": "Portada Blockchain y trazabilidad alimentaria: cadena pesquera y control de calidad de origen a consumidor."
+        },
+        {
+          "id": "d2-10",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.26.40 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.26.40%E2%80%AFp.m..png",
+          "title": "Atún — trazabilidad digital",
+          "created": "2026-04-14 20:26:45",
+          "summary": "Trazabilidad alimentaria (atún): proceso en papel, errores, silos informativos y sostenibilidad dudosa frente a plataforma digital que conecta actores, automatiza y reduce costes de gestión con documentos auténticos."
+        },
+        {
+          "id": "d2-11",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.28.51 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.28.51%E2%80%AFp.m..png",
+          "title": "Energía — portada",
+          "created": "2026-04-14 20:28:56",
+          "summary": "Portada Blockchain y energía: transición energética, paneles y microrredes."
+        },
+        {
+          "id": "d2-12",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.29.01 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.29.01%E2%80%AFp.m..png",
+          "title": "Microrred y smart meter",
+          "created": "2026-04-14 20:29:06",
+          "summary": "Energía: monopolios frente a precedente de intercambio P2P (Brooklyn). Solución en tres pilares: microrred, contador inteligente que alimenta contratos en Ethereum para monetizar excedentes y competencia entre microrredes para precios."
+        },
+        {
+          "id": "d2-13",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.32.49 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.32.49%E2%80%AFp.m..png",
+          "title": "Videojuegos — portada",
+          "created": "2026-04-14 20:32:54",
+          "summary": "Portada Blockchain y videojuegos: activos digitales, economías de juego y propiedad del jugador."
+        },
+        {
+          "id": "d2-14",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.35.54 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.35.54%E2%80%AFp.m..png",
+          "title": "Fortnite, Ubisoft, ERC-721",
+          "created": "2026-04-14 20:35:59",
+          "summary": "Videojuegos: el progreso queda preso del servidor centralizado; Fortnite y economía de cosméticos; Ubisoft y NFT intercambiables en Ethereum con contratos ERC-721."
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "label": "Stack Web3 y redes",
+      "slides": [
+        {
+          "id": "d2-15",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.39.38 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.39.38%E2%80%AFp.m..png",
+          "title": "¿Qué tecnologías en Web3?",
+          "created": "2026-04-14 20:39:43",
+          "summary": "Pregunta guía: ¿qué tecnologías se usan en blockchain y Web3? Transición del día 1 al taller técnico."
+        },
+        {
+          "id": "d2-16",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.40.18 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.40.18%E2%80%AFp.m..png",
+          "title": "Misiones: stack y demo",
+          "created": "2026-04-14 20:40:23",
+          "summary": "Misiones del bloque: enumerar lenguajes, frameworks y herramientas reales en dApps Web3 y realizar demo técnica de proyecto."
+        },
+        {
+          "id": "d2-17",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.40.52 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.40.52%E2%80%AFp.m..png",
+          "title": "Solidity y Rust",
+          "created": "2026-04-14 20:40:58",
+          "summary": "Lenguajes protagonistas en blockchain: Solidity (EVM) y Rust (rendimiento y ecosistemas alternativos)."
+        },
+        {
+          "id": "d2-18",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.41.19 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.41.19%E2%80%AFp.m..png",
+          "title": "Puente Web2 → Web3",
+          "created": "2026-04-14 20:41:25",
+          "summary": "Puente desde Web2: JavaScript se acerca a Solidity en curva de aprendizaje; C++ a Rust por control de bajo nivel y exigencia de rendimiento."
+        },
+        {
+          "id": "d2-19",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.41.37 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.41.37%E2%80%AFp.m..png",
+          "title": "Ranking de redes",
+          "created": "2026-04-14 20:41:42",
+          "summary": "Ranking orientativo de redes con más desarrolladores activos: Ethereum lidera; le siguen Solana, Polkadot, Cosmos; aparecen también Polygon, Base, Arbitrum, ICP y Cardano. Sirve para priorizar especialización (EVM vs no-EVM)."
+        },
+        {
+          "id": "d2-20",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.43.24 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.43.24%E2%80%AFp.m..png",
+          "title": "Stack EVM (1ª gen)",
+          "created": "2026-04-14 20:43:29",
+          "summary": "Redes de primera generación (enfoque EVM): Ethereum, EVM, Solidity, Remix, Hardhat, Foundry, ethers.js, OpenZeppelin, Chainlink, estándares NFT y DAO."
+        },
+        {
+          "id": "d2-21",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.47.36 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.47.36%E2%80%AFp.m..png",
+          "title": "Stack no-EVM (2ª gen)",
+          "created": "2026-04-14 20:47:42",
+          "summary": "Redes de segunda generación (no-EVM): Solana, Rust, Cosmos, CosmWasm, frontend con Next.js y Tailwind, tooling Rust (p. ej. Rocket, rusqlite). Contraste con pila EVM."
+        }
+      ]
+    },
+    {
+      "id": "demo",
+      "label": "Demo hotel y arquitectura",
+      "slides": [
+        {
+          "id": "d2-22",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.50.17 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.50.17%E2%80%AFp.m..png",
+          "title": "Demo hoteles — agenda",
+          "created": "2026-04-14 20:50:23",
+          "summary": "Demo en torno a hoteles: tokenización, identidad descentralizada y líneas de demo IA + cadena (IA como capa de uso y cadena como registro de responsabilidad)."
+        },
+        {
+          "id": "d2-23",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.50.25 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.50.25%E2%80%AFp.m..png",
+          "title": "Demo hoteles — refuerzo",
+          "created": "2026-04-14 20:50:30",
+          "summary": "Misma diapositiva de agenda (refuerzo visual): Booking descentralizado, DID y demos de IA con blockchain."
+        },
+        {
+          "id": "d2-24",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.52.08 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.52.08%E2%80%AFp.m..png",
+          "title": "NFT habitación y DID",
+          "created": "2026-04-14 20:52:14",
+          "summary": "Demo técnica tokenización e identidad: habitación como NFT de reserva y acceso; reglas en contrato; beneficios de trazabilidad, validación de acceso con identidad digital y reglas transparentes. Referencia a booking descentralizado."
+        },
+        {
+          "id": "d2-25",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 8.53.00 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%208.53.00%E2%80%AFp.m..png",
+          "title": "Proyecto visual (destino)",
+          "created": "2026-04-14 20:53:06",
+          "summary": "Proyecto visual «Booking Web3»: escena de destino (Kyoto) como metáfora de experiencia de viaje tokenizada."
+        },
+        {
+          "id": "d2-26",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.03.27 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.03.27%E2%80%AFp.m..png",
+          "title": "UI Hotel California NFT",
+          "created": "2026-04-14 21:03:33",
+          "summary": "Interfaz Hotel California NFT: compra, resumen, mayorista, mis tokens; filtros por fechas y tipo; tips de ROI y riesgo (diversificar, estacionalidad). Pagos en ETH."
+        },
+        {
+          "id": "d2-27",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.09.10 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.09.10%E2%80%AFp.m..png",
+          "title": "Arquitectura Besu + wagmi",
+          "created": "2026-04-14 21:09:16",
+          "summary": "Arquitectura de referencia: frontend React/TS con módulos de identidad, confianza, token factory y marketplace; capa Web3 Rainbow → wagmi → viem; JSON-RPC a nodo Besu; contratos Solidity (identidad, factory, tokens clonables); MongoDB para certificados off-chain."
+        }
+      ]
+    },
+    {
+      "id": "ia-chain",
+      "label": "IA + blockchain en práctica",
+      "slides": [
+        {
+          "id": "d2-28",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.11.51 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.11.51%E2%80%AFp.m..png",
+          "title": "Dos pilares IA + cadena",
+          "created": "2026-04-14 21:11:56",
+          "summary": "Dos pilares de demo Blockchain + IA: IA como frontend natural de Web3 y blockchain como sistema de responsabilidad y auditoría de la IA (referencia a booking descentralizado)."
+        },
+        {
+          "id": "d2-29",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.14.31 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.14.31%E2%80%AFp.m..png",
+          "title": "IA como frontend",
+          "created": "2026-04-14 21:14:37",
+          "summary": "IA como frontend: el usuario habla en lenguaje natural; el agente interpreta, ejecuta y registra certificado on-chain. Diagrama capas IA frente a bloque Web3."
+        },
+        {
+          "id": "d2-30",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.19.54 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.19.54%E2%80%AFp.m..png",
+          "title": "Sesión en vivo",
+          "created": "2026-04-14 21:20:00",
+          "summary": "Plan general visto en streaming: instructor en CodeCrypto Academy (sesión en vivo del taller)."
+        },
+        {
+          "id": "d2-31",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.20.08 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.20.08%E2%80%AFp.m..png",
+          "title": "Cadena como auditoría IA",
+          "created": "2026-04-14 21:20:15",
+          "summary": "Blockchain como responsabilidad de la IA: registrar petición, interpretación y transacción; trazabilidad, auditoría independiente e historial no manipulable. Cita de contexto sectorial TOKEN2049 / visión sobre control de la IA."
+        },
+        {
+          "id": "d2-32",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.23.45 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.23.45%E2%80%AFp.m..png",
+          "title": "MetaMask en demo",
+          "created": "2026-04-14 21:23:51",
+          "summary": "Demostración práctica con cartera (MetaMask) y flujo de reserva en la demo."
+        },
+        {
+          "id": "d2-33",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.24.40 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.24.40%E2%80%AFp.m..png",
+          "title": "MCP + arquitectura LLM",
+          "created": "2026-04-14 21:24:46",
+          "summary": "Arquitectura extendida IA: React/Next, chat conversacional, cliente LLM (ChatGPT, Gemini, Claude); backend Node/Express/WebSocket con agente Claude; servidores MCP (hotel, app, wallet); contratos Hotel.sol y Utils.sol; Besu, Foundry, OpenZeppelin, ERC-721."
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "label": "Roadmap y día 3",
+      "slides": [
+        {
+          "id": "d2-34",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.28.33 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.28.33%E2%80%AFp.m..png",
+          "title": "¿Qué tecnologías aprender?",
+          "created": "2026-04-14 21:28:39",
+          "summary": "Pregunta de transición: ¿qué tecnologías tengo que aprender? Encaje con el perfil híbrido Web2 + Web3 + IA."
+        },
+        {
+          "id": "d2-35",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.28.43 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.28.43%E2%80%AFp.m..png",
+          "title": "Stack completo 2026",
+          "created": "2026-04-14 21:28:49",
+          "summary": "Stack completo 2026 para programadores: bloque EVM (Solidity, Foundry, Hardhat, OZ, ethers, MetaMask); Solana/no-EVM (Rust, Anchor, SPL, Phantom, Cosmos SDK); web full-stack (Next, React 19, TS, Node, BBDD); IA aplicada (Claude, MCP, RAG, agentes); DevOps (GitHub, Docker, tests, testnets)."
+        },
+        {
+          "id": "d2-36",
+          "file": "Captura de pantalla 2026-04-14 a la(s) 9.31.51 p.m..png",
+          "src": "/imagenes-apoyo/dia-2/Captura%20de%20pantalla%202026-04-14%20a%20la(s)%209.31.51%E2%80%AFp.m..png",
+          "title": "Anticipo del día 3",
+          "created": "2026-04-14 21:31:56",
+          "summary": "Cierre: avance del día 3 (salidas laborales, proyectos de la comunidad CodeCrypto y roadmap técnico 2026). Cita sobre IA que cambia reglas y blockchain como base para construir con más transparencia."
+        }
+      ]
+    }
+  ]
+}

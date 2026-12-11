@@ -1,0 +1,659 @@
+{
+  "title": "Día 1 — Hilo conductor (orden por captura)",
+  "sections": [
+    {
+      "id": "intro",
+      "label": "Introducción y ponente",
+      "slides": [
+        {
+          "id": "s01",
+          "file": "01_objetivos_tres_clases_web3_blockchain_ia.png",
+          "src": "/imagenes-apoyo/dia-1/01_objetivos_tres_clases_web3_blockchain_ia.png",
+          "title": "objetivos tres clases Web3 blockchain ia",
+          "created": "2026-04-13 19:38:59",
+          "summary": "Diapositiva «por qué estas tres clases»: objetivos del curso (IA + blockchain, aplicaciones, stack, demos, empleo, roadmap validado)."
+        },
+        {
+          "id": "s02",
+          "file": "02_encuesta_whatsapp_motivacion_tecnica.png",
+          "src": "/imagenes-apoyo/dia-1/02_encuesta_whatsapp_motivacion_tecnica.png",
+          "title": "encuesta whatsapp motivacion tecnica",
+          "created": "2026-04-13 19:40:29",
+          "summary": "Cita sobre actualizarse técnicamente y resultados de encuesta en WhatsApp (motivaciones de futuro y formación)."
+        },
+        {
+          "id": "s03",
+          "file": "03_cv_instructor_telecom_bbva_telefonica.png",
+          "src": "/imagenes-apoyo/dia-1/03_cv_instructor_telecom_bbva_telefonica.png",
+          "title": "cv instructor telecom bbva telefonica",
+          "created": "2026-04-13 19:42:08",
+          "summary": "Experiencia profesional del instructor: ingeniero telecom y software, más de 15 años; trayectoria en BBVA, Vodafone, Telefónica, AYESA y Oficina Europea de Patentes."
+        },
+        {
+          "id": "s04",
+          "file": "04_narrativa_personal_antes_blockchain.png",
+          "src": "/imagenes-apoyo/dia-1/04_narrativa_personal_antes_blockchain.png",
+          "title": "narrativa personal antes blockchain",
+          "created": "2026-04-13 19:43:28",
+          "summary": "«Cómo me sentía antes de blockchain»: hechos personales y consecuencias (desmotivación, sensación de quedarse atrás, trabajo solo por dinero)."
+        },
+        {
+          "id": "s05",
+          "file": "05_cambio_carrera_investigacion_5g_ia.png",
+          "src": "/imagenes-apoyo/dia-1/05_cambio_carrera_investigacion_5g_ia.png",
+          "title": "cambio carrera investigacion 5g ia",
+          "created": "2026-04-13 19:44:16",
+          "summary": "«Entendí que tenía que cambiar mi carrera»: libros, investigación, foco en 5G, IA y blockchain y profesionalización."
+        },
+        {
+          "id": "s06",
+          "file": "06_timeline_codecrypto_academy_alumnos.png",
+          "src": "/imagenes-apoyo/dia-1/06_timeline_codecrypto_academy_alumnos.png",
+          "title": "timeline codecrypto academy alumnos",
+          "created": "2026-04-13 19:46:28",
+          "summary": "«Mi camino hacia Web3»: línea de tiempo 2015–2026, foto de grupo, más de 500 alumnos en más de 20 países."
+        },
+        {
+          "id": "s07",
+          "file": "07_linkedin_claudio_briceno_banner_codecrypto.png",
+          "src": "/imagenes-apoyo/dia-1/07_linkedin_claudio_briceno_banner_codecrypto.png",
+          "title": "linkedin claudio briceno banner codecrypto",
+          "created": "2026-04-13 19:47:21",
+          "summary": "Perfil del ponente Claudio Briceño (CEO CodeCrypto): banner de convocatoria con JS, React y Kubernetes y enlace a codecrypto.academy."
+        },
+        {
+          "id": "s08",
+          "file": "08_linkedin_perfil_profesional_continuacion.png",
+          "src": "/imagenes-apoyo/dia-1/08_linkedin_perfil_profesional_continuacion.png",
+          "title": "linkedin perfil profesional continuacion",
+          "created": "2026-04-13 19:47:55",
+          "summary": "«Qué vas a aprender en tres días»: sesiones directas, importancia de asistir a las tres y tono de formación tipo máster."
+        },
+        {
+          "id": "s09",
+          "file": "09_banner_crack_tecnico_primera_generacion.png",
+          "src": "/imagenes-apoyo/dia-1/09_banner_crack_tecnico_primera_generacion.png",
+          "title": "banner crack tecnico primera generacion",
+          "created": "2026-04-13 19:49:38",
+          "summary": "Índice amplio del curso: plan de carrera Web3, transición Web2–Web3, DAOs, DeFi, identidad descentralizada, tokenización, trazabilidad, IA para devs y agentes."
+        },
+        {
+          "id": "s10",
+          "file": "10_temario_dia1_entorno_web2_web3_aplicaciones.png",
+          "src": "/imagenes-apoyo/dia-1/10_temario_dia1_entorno_web2_web3_aplicaciones.png",
+          "title": "temario dia1 entorno web2 Web3 aplicaciones",
+          "created": "2026-04-13 19:51:32",
+          "summary": "Día 1: preguntas sobre el mundo tech y el perfil del desarrollador; tres bloques (entorno actual, paso a Web3, seis aplicaciones típicas)."
+        }
+      ]
+    },
+    {
+      "id": "entorno",
+      "label": "Entorno tech y mercado",
+      "slides": [
+        {
+          "id": "s11",
+          "file": "11_entorno_tech_contexto_aula_01.png",
+          "src": "/imagenes-apoyo/dia-1/11_entorno_tech_contexto_aula_01.png",
+          "title": "entorno tech contexto aula 01",
+          "created": "2026-04-13 19:52:27",
+          "summary": "Vista previa del día 2: casos de uso, stack Web3, demo técnica de tokenización y bloque blockchain + Web3 + IA."
+        },
+        {
+          "id": "s12",
+          "file": "12_entorno_tech_contexto_aula_02.png",
+          "src": "/imagenes-apoyo/dia-1/12_entorno_tech_contexto_aula_02.png",
+          "title": "entorno tech contexto aula 02",
+          "created": "2026-04-13 19:53:18",
+          "summary": "Vista previa del día 3: salidas laborales, proyectos de la comunidad y roadmap técnico 2026."
+        },
+        {
+          "id": "s13",
+          "file": "13_entorno_tech_contexto_aula_03.png",
+          "src": "/imagenes-apoyo/dia-1/13_entorno_tech_contexto_aula_03.png",
+          "title": "entorno tech contexto aula 03",
+          "created": "2026-04-13 19:54:03",
+          "summary": "Dos misiones: el trabajo de desarrollador no desaparece pero cambia el valor; Web3 como evolución desde Web2 (no solo «subirse» a la IA)."
+        },
+        {
+          "id": "s14",
+          "file": "14_entorno_tech_contexto_aula_04.png",
+          "src": "/imagenes-apoyo/dia-1/14_entorno_tech_contexto_aula_04.png",
+          "title": "entorno tech contexto aula 04",
+          "created": "2026-04-13 19:54:24",
+          "summary": "Encuesta de motivación y titular sobre despidos masivos de programadores en grandes tecnológicas."
+        },
+        {
+          "id": "s15",
+          "file": "15_amodei_antropic_90_porciento_codigo_ia.png",
+          "src": "/imagenes-apoyo/dia-1/15_amodei_antropic_90_porciento_codigo_ia.png",
+          "title": "amodei antropic 90 porciento codigo ia",
+          "created": "2026-04-13 19:55:16",
+          "summary": "Texto sobre predicciones de líderes tech: cita de Dario Amodei (Anthropic) y debate sobre minoría de desarrolladores humanos."
+        },
+        {
+          "id": "s16",
+          "file": "16_referentes_industria_desarrolladores_minoría.png",
+          "src": "/imagenes-apoyo/dia-1/16_referentes_industria_desarrolladores_minoría.png",
+          "title": "referentes industria desarrolladores minoría",
+          "created": "2026-04-13 19:56:02",
+          "summary": "IA que automatiza lógica, pruebas y despliegues; la IA «nivela» el campo y herramientas como ChatGPT."
+        },
+        {
+          "id": "s17",
+          "file": "17_automatizacion_cualificaciones_programadores.png",
+          "src": "/imagenes-apoyo/dia-1/17_automatizacion_cualificaciones_programadores.png",
+          "title": "automatizacion cualificaciones programadores",
+          "created": "2026-04-13 19:57:01",
+          "summary": "Hecho 2: necesidad de seguir aprendiendo y adaptar el perfil para diferenciarse en el mercado."
+        },
+        {
+          "id": "s18",
+          "file": "18_entorno_tech_cierre_bloque_01.png",
+          "src": "/imagenes-apoyo/dia-1/18_entorno_tech_cierre_bloque_01.png",
+          "title": "entorno tech cierre bloque 01",
+          "created": "2026-04-13 19:57:51",
+          "summary": "Uso profesional de la IA con herramientas tipo Cursor y Claude Code sin convertirse en investigador de modelos."
+        },
+        {
+          "id": "s19",
+          "file": "19_entorno_tech_cierre_bloque_02.png",
+          "src": "/imagenes-apoyo/dia-1/19_entorno_tech_cierre_bloque_02.png",
+          "title": "entorno tech cierre bloque 02",
+          "created": "2026-04-13 19:59:00",
+          "summary": "Hecho 3: no hace falta tirar todo el stack Web2 de golpe ni volverse solo «desarrollador IA» de la noche a la mañana."
+        },
+        {
+          "id": "s20",
+          "file": "20_web3_blockchain_definicion_encaje_profesional.png",
+          "src": "/imagenes-apoyo/dia-1/20_web3_blockchain_definicion_encaje_profesional.png",
+          "title": "web3 blockchain definicion encaje profesional",
+          "created": "2026-04-13 19:59:29",
+          "summary": "Definición de Web3 y blockchain: control, veracidad y propiedad; Web3 ligado a blockchain; IA como capa que necesita reglas en la base."
+        },
+        {
+          "id": "s21",
+          "file": "21_transicion_web2_web3_apertura.png",
+          "src": "/imagenes-apoyo/dia-1/21_transicion_web2_web3_apertura.png",
+          "title": "transicion web2 Web3 apertura",
+          "created": "2026-04-13 20:02:54",
+          "summary": "Hecho 4: la evolución natural del perfil técnico es Web3; la IA ya tuvo un gran impulso y blockchain aún ofrece hueco profesional."
+        },
+        {
+          "id": "s22",
+          "file": "22_mercado_28_mil_ingenieros_blockchain_vs_lenguajes.png",
+          "src": "/imagenes-apoyo/dia-1/22_mercado_28_mil_ingenieros_blockchain_vs_lenguajes.png",
+          "title": "mercado 28 mil ingenieros blockchain vs lenguajes",
+          "created": "2026-04-13 20:03:21",
+          "summary": "Comparativa de millones de desarrolladores en lenguajes clásicos frente a unos 28.000 ingenieros blockchain en el mundo."
+        }
+      ]
+    },
+    {
+      "id": "blockchain",
+      "label": "Blockchain, Web3 y transición",
+      "slides": [
+        {
+          "id": "s23",
+          "file": "23_entorno_tech_slide_seguimiento_01.png",
+          "src": "/imagenes-apoyo/dia-1/23_entorno_tech_slide_seguimiento_01.png",
+          "title": "entorno tech slide seguimiento 01",
+          "created": "2026-04-13 20:04:10",
+          "summary": "Diapositiva «Lenguajes & Blockchains» con la misma idea de escasez de perfiles blockchain frente a lenguajes masivos."
+        },
+        {
+          "id": "s24",
+          "file": "24_video_intro_blockchain_animacion.png",
+          "src": "/imagenes-apoyo/dia-1/24_video_intro_blockchain_animacion.png",
+          "title": "video intro blockchain animacion",
+          "created": "2026-04-13 20:04:57",
+          "summary": "Comparativa de volumen de profesionales Web2 frente a Web3 y mensaje de oportunidad (aprox. uno de cada mil con conocimiento blockchain)."
+        },
+        {
+          "id": "s25",
+          "file": "25_blockchain_por_que_importa_slide.png",
+          "src": "/imagenes-apoyo/dia-1/25_blockchain_por_que_importa_slide.png",
+          "title": "blockchain por que importa slide",
+          "created": "2026-04-13 20:05:22",
+          "summary": "Pregunta con código QR: qué harías hoy para actualizar tu perfil (opciones sobre IA, Web2 y especialización)."
+        },
+        {
+          "id": "s26",
+          "file": "26_blockchain_que_es_intro_01.png",
+          "src": "/imagenes-apoyo/dia-1/26_blockchain_que_es_intro_01.png",
+          "title": "blockchain que es intro 01",
+          "created": "2026-04-13 20:10:10",
+          "summary": "Gráfico circular: sectores que adoptan blockchain y Web3 (TI/Telco, administración, finanzas, educación, cadena de suministro, etc.)."
+        },
+        {
+          "id": "s27",
+          "file": "27_blockchain_que_es_intro_02.png",
+          "src": "/imagenes-apoyo/dia-1/27_blockchain_que_es_intro_02.png",
+          "title": "blockchain que es intro 02",
+          "created": "2026-04-13 20:10:51",
+          "summary": "Cuadrícula de ejemplos de gobiernos y países usando blockchain en servicios públicos y proyectos digitales."
+        },
+        {
+          "id": "s28",
+          "file": "28_tipos_arquitectura_red_intro.png",
+          "src": "/imagenes-apoyo/dia-1/28_tipos_arquitectura_red_intro.png",
+          "title": "tipos arquitectura red intro",
+          "created": "2026-04-13 20:11:29",
+          "summary": "Misiones del bloque: explicar bien qué es blockchain y por qué importa la transición desde Web2."
+        },
+        {
+          "id": "s29",
+          "file": "29_arquitectura_centralizada_vs_descentralizada_web2_web3.png",
+          "src": "/imagenes-apoyo/dia-1/29_arquitectura_centralizada_vs_descentralizada_web2_web3.png",
+          "title": "arquitectura centralizada vs descentralizada web2 web3",
+          "created": "2026-04-13 20:11:50",
+          "summary": "Tipos de arquitectura de red: centralizada (Web2) frente a descentralizada (Web3) con protocolo de consenso."
+        },
+        {
+          "id": "s30",
+          "file": "30_protocolo_consenso_red_distribuida.png",
+          "src": "/imagenes-apoyo/dia-1/30_protocolo_consenso_red_distribuida.png",
+          "title": "protocolo consenso red distribuida",
+          "created": "2026-04-13 20:14:59",
+          "summary": "Blockchain como DLT y bases de datos descentralizadas; reflexión inicial sobre cómo opera la red de Bitcoin."
+        },
+        {
+          "id": "s31",
+          "file": "31_blockchain_propiedades_inmutabilidad.png",
+          "src": "/imagenes-apoyo/dia-1/31_blockchain_propiedades_inmutabilidad.png",
+          "title": "blockchain propiedades inmutabilidad",
+          "created": "2026-04-13 20:16:35",
+          "summary": "Matiz: blockchain es solo un tipo de DLT; existe un abanico más amplio de tecnologías de libro distribuido."
+        },
+        {
+          "id": "s32",
+          "file": "32_distribucion_datos_hash.png",
+          "src": "/imagenes-apoyo/dia-1/32_distribucion_datos_hash.png",
+          "title": "distribucion datos hash",
+          "created": "2026-04-13 20:18:24",
+          "summary": "Comparativa de DLT: blockchain, hashgraph, DAG y Holochain (tabla con minería, TPS, estructura y validación)."
+        },
+        {
+          "id": "s33",
+          "file": "33_bloques_encadenados_explicacion.png",
+          "src": "/imagenes-apoyo/dia-1/33_bloques_encadenados_explicacion.png",
+          "title": "bloques encadenados explicacion",
+          "created": "2026-04-13 20:21:12",
+          "summary": "Elección de blockchain según protocolos de consenso (PoW, PoS, PoA, etc.) y tabla comparativa de enfoques."
+        },
+        {
+          "id": "s34",
+          "file": "34_evolucion_web1_web2_web3_comparativa_logos.png",
+          "src": "/imagenes-apoyo/dia-1/34_evolucion_web1_web2_web3_comparativa_logos.png",
+          "title": "evolucion web1 web2 Web3 comparativa logos",
+          "created": "2026-04-13 20:23:29",
+          "summary": "Tipos de blockchain: públicas (sin permiso), privadas (con permiso e identidades conocidas) y federadas o de consorcio."
+        },
+        {
+          "id": "s35",
+          "file": "35_transicion_timeline_web2_web2_5_web3.png",
+          "src": "/imagenes-apoyo/dia-1/35_transicion_timeline_web2_web2_5_web3.png",
+          "title": "transicion timeline web2 web2 5 web3",
+          "created": "2026-04-13 20:24:31",
+          "summary": "Evolución Web1, Web2 y Web3 con logos representativos de cada era."
+        },
+        {
+          "id": "s36",
+          "file": "36_transicion_metaphora_generaciones.png",
+          "src": "/imagenes-apoyo/dia-1/36_transicion_metaphora_generaciones.png",
+          "title": "transicion metaphora generaciones",
+          "created": "2026-04-13 20:26:07",
+          "summary": "Tabla «dos mundos»: equivalentes Web2 frente a aplicaciones descentralizadas (navegador, almacenamiento, redes, mensajería, etc.)."
+        },
+        {
+          "id": "s37",
+          "file": "37_web3_stack_capas_01.png",
+          "src": "/imagenes-apoyo/dia-1/37_web3_stack_capas_01.png",
+          "title": "web3 stack capas 01",
+          "created": "2026-04-13 20:26:33",
+          "summary": "Transición tecnológica: Web2 y Web3 como evolución de las aplicaciones y sistemas que ya usamos; flecha con fase intermedia «?»."
+        },
+        {
+          "id": "s38",
+          "file": "38_web3_stack_capas_02.png",
+          "src": "/imagenes-apoyo/dia-1/38_web3_stack_capas_02.png",
+          "title": "web3 stack capas 02",
+          "created": "2026-04-13 20:27:09",
+          "summary": "Mensaje: conviene dominar bien el mundo Web2 para transicionar a Web3; mismo esquema de flechas de transición."
+        },
+        {
+          "id": "s39",
+          "file": "39_web3_stack_capas_03.png",
+          "src": "/imagenes-apoyo/dia-1/39_web3_stack_capas_03.png",
+          "title": "web3 stack capas 03",
+          "created": "2026-04-13 20:27:22",
+          "summary": "Esquema Web2 (centralizado) y Web3 (descentralizado) con la fase intermedia simbolizada con «?»."
+        },
+        {
+          "id": "s40",
+          "file": "40_web3_aplicaciones_seis_ejes.png",
+          "src": "/imagenes-apoyo/dia-1/40_web3_aplicaciones_seis_ejes.png",
+          "title": "web3 aplicaciones seis ejes",
+          "created": "2026-04-13 20:27:36",
+          "summary": "Logos de grandes plataformas Web2 centralizadas y marcas de IA (nube y asistentes) como referencia del estado actual."
+        },
+        {
+          "id": "s41",
+          "file": "41_aplicaciones_casos_uso_sector_01.png",
+          "src": "/imagenes-apoyo/dia-1/41_aplicaciones_casos_uso_sector_01.png",
+          "title": "aplicaciones casos uso sector 01",
+          "created": "2026-04-13 20:29:28",
+          "summary": "Malla de logos de redes y proyectos del ecosistema Web3 descentralizado (Ethereum, Solana, Polygon, Cosmos, etc.)."
+        },
+        {
+          "id": "s42",
+          "file": "42_aplicaciones_casos_uso_sector_02.png",
+          "src": "/imagenes-apoyo/dia-1/42_aplicaciones_casos_uso_sector_02.png",
+          "title": "aplicaciones casos uso sector 02",
+          "created": "2026-04-13 20:30:01",
+          "summary": "Coexistencia de sistemas Web2 y Web3 y etapa híbrida Web2.5 en la misma línea de flechas."
+        },
+        {
+          "id": "s43",
+          "file": "43_aplicaciones_casos_uso_sector_03.png",
+          "src": "/imagenes-apoyo/dia-1/43_aplicaciones_casos_uso_sector_03.png",
+          "title": "aplicaciones casos uso sector 03",
+          "created": "2026-04-13 20:32:12",
+          "summary": "Flecha de transición con logos en cada fase (ej. nubes y redes tradicionales vs redes blockchain y plataformas híbridas)."
+        },
+        {
+          "id": "s44",
+          "file": "44_transicion_web2_web3_fotos_timeline.png",
+          "src": "/imagenes-apoyo/dia-1/44_transicion_web2_web3_fotos_timeline.png",
+          "title": "transicion web2 Web3 fotos timeline",
+          "created": "2026-04-13 20:32:45",
+          "summary": "Metáfora visual Web2 frente a Web3 con fotos y franja Web2 → Web2.5 → Web3."
+        }
+      ]
+    },
+    {
+      "id": "aplicaciones",
+      "label": "Tokenización y aplicaciones reales",
+      "slides": [
+        {
+          "id": "s45",
+          "file": "45_aplicaciones_ecosistema_tokenizacion_intro.png",
+          "src": "/imagenes-apoyo/dia-1/45_aplicaciones_ecosistema_tokenizacion_intro.png",
+          "title": "aplicaciones ecosistema tokenizacion intro",
+          "created": "2026-04-13 20:33:32",
+          "summary": "Tres imágenes generacionales para Web2, Web2.5 y Web3 con marcador en la fase intermedia."
+        },
+        {
+          "id": "s46",
+          "file": "46_tokenizacion_ciudad_isometrica.png",
+          "src": "/imagenes-apoyo/dia-1/46_tokenizacion_ciudad_isometrica.png",
+          "title": "tokenizacion ciudad isometrica",
+          "created": "2026-04-13 20:36:30",
+          "summary": "Introducción a «en qué aplicaciones trabajaré»: blockchain como tecnología transversal a sectores."
+        },
+        {
+          "id": "s47",
+          "file": "47_tokenizacion_activos_digitales.png",
+          "src": "/imagenes-apoyo/dia-1/47_tokenizacion_activos_digitales.png",
+          "title": "tokenizacion activos digitales",
+          "created": "2026-04-13 20:38:05",
+          "summary": "Collage de noticias y ejemplos de las líneas de aplicación: tokenización, identidad, trazabilidad, DeFi, DAOs e IA + blockchain."
+        },
+        {
+          "id": "s48",
+          "file": "48_tokenizacion_financiera_instrumentos.png",
+          "src": "/imagenes-apoyo/dia-1/48_tokenizacion_financiera_instrumentos.png",
+          "title": "tokenizacion financiera instrumentos",
+          "created": "2026-04-13 20:38:25",
+          "summary": "Título de sección «1. Tokenización (RWA)» como inicio del bloque de aplicaciones."
+        },
+        {
+          "id": "s49",
+          "file": "49_tokenizacion_tangible_lista_activos_reales.png",
+          "src": "/imagenes-apoyo/dia-1/49_tokenizacion_tangible_lista_activos_reales.png",
+          "title": "tokenizacion tangible lista activos reales",
+          "created": "2026-04-13 20:39:20",
+          "summary": "Definición de tokenizar activos tangibles e intangibles y beneficios (liquidez, fracción de propiedad, trazabilidad)."
+        },
+        {
+          "id": "s50",
+          "file": "50_tokenizacion_rentas_valor_extra.png",
+          "src": "/imagenes-apoyo/dia-1/50_tokenizacion_rentas_valor_extra.png",
+          "title": "tokenizacion rentas valor extra",
+          "created": "2026-04-13 20:42:08",
+          "summary": "Listado de qué activos tangibles se pueden tokenizar (inmuebles, maquinaria, vehículos, efectivo, stablecoins, arte, etc.)."
+        },
+        {
+          "id": "s51",
+          "file": "51_tokenizacion_rwa_petroleo_latam_75_millones.png",
+          "src": "/imagenes-apoyo/dia-1/51_tokenizacion_rwa_petroleo_latam_75_millones.png",
+          "title": "tokenizacion rwa petroleo latam 75 millones",
+          "created": "2026-04-13 20:44:55",
+          "summary": "Tokenización de intangibles: propiedad intelectual, datos de clientes, know-how y software propietario."
+        },
+        {
+          "id": "s52",
+          "file": "52_trazabilidad_supply_chain_caso.png",
+          "src": "/imagenes-apoyo/dia-1/52_trazabilidad_supply_chain_caso.png",
+          "title": "trazabilidad supply chain caso",
+          "created": "2026-04-13 20:46:06",
+          "summary": "Noticia sobre tokenización de operación de petróleo y gas por decenas de millones de dólares en Latinoamérica."
+        },
+        {
+          "id": "s53",
+          "file": "53_trazabilidad_sector_extra.png",
+          "src": "/imagenes-apoyo/dia-1/53_trazabilidad_sector_extra.png",
+          "title": "trazabilidad sector extra",
+          "created": "2026-04-13 20:47:18",
+          "summary": "Definición de trazabilidad en cadena de suministro con datos inmutables y visibles para empresas y clientes."
+        },
+        {
+          "id": "s54",
+          "file": "54_salud_blockchain_caso_estudio.png",
+          "src": "/imagenes-apoyo/dia-1/54_salud_blockchain_caso_estudio.png",
+          "title": "salud blockchain caso estudio",
+          "created": "2026-04-13 20:48:44",
+          "summary": "Esquema de qué se puede trazar: alimentación, logística, lucha contra falsificaciones y transparencia al consumidor."
+        },
+        {
+          "id": "s55",
+          "file": "55_aplicaciones_noticia_medio.png",
+          "src": "/imagenes-apoyo/dia-1/55_aplicaciones_noticia_medio.png",
+          "title": "aplicaciones noticia medio",
+          "created": "2026-04-13 20:49:52",
+          "summary": "Noticia: Paraguay planea trazabilidad blockchain de la producción cárnica a nivel país."
+        },
+        {
+          "id": "s56",
+          "file": "56_identidad_descentralizada_caso.png",
+          "src": "/imagenes-apoyo/dia-1/56_identidad_descentralizada_caso.png",
+          "title": "identidad descentralizada caso",
+          "created": "2026-04-13 20:51:36",
+          "summary": "Portada del apartado «3. Identidad digital» dentro de las aplicaciones Web3."
+        },
+        {
+          "id": "s57",
+          "file": "57_daos_gobernanza_intro.png",
+          "src": "/imagenes-apoyo/dia-1/57_daos_gobernanza_intro.png",
+          "title": "daos gobernanza intro",
+          "created": "2026-04-13 20:52:17",
+          "summary": "Ejemplos de identidad tradicional centralizada: banca móvil, títulos, tarjeta sanitaria, redes sociales y DNI."
+        },
+        {
+          "id": "s58",
+          "file": "58_resumen_bloque_aplicaciones_web3.png",
+          "src": "/imagenes-apoyo/dia-1/58_resumen_bloque_aplicaciones_web3.png",
+          "title": "resumen bloque aplicaciones web3",
+          "created": "2026-04-13 20:54:57",
+          "summary": "Artículo sobre IA y blockchain en educación y credenciales verificables en cadena."
+        },
+        {
+          "id": "s59",
+          "file": "59_caso_gobierno_nl_linea_mexico_eth_denver.png",
+          "src": "/imagenes-apoyo/dia-1/59_caso_gobierno_nl_linea_mexico_eth_denver.png",
+          "title": "caso gobierno nl linea mexico eth denver",
+          "created": "2026-04-13 20:59:06",
+          "summary": "Identidad digital descentralizada (DID): cartera digital, pilotos europeos y calendario hacia credenciales digitales obligatorias."
+        },
+        {
+          "id": "s60",
+          "file": "60_comunidad_proyectos_codecrypto.png",
+          "src": "/imagenes-apoyo/dia-1/60_comunidad_proyectos_codecrypto.png",
+          "title": "comunidad proyectos codecrypto",
+          "created": "2026-04-13 21:01:09",
+          "summary": "Caso de gobierno: Nuevo León (México), ventanilla digital, reducción de trámites e identidad; referencia a presentación en foro internacional."
+        },
+        {
+          "id": "s61",
+          "file": "61_stablecoins_remesas_contexto.png",
+          "src": "/imagenes-apoyo/dia-1/61_stablecoins_remesas_contexto.png",
+          "title": "stablecoins remesas contexto",
+          "created": "2026-04-13 21:02:37",
+          "summary": "Bloque DeFi (punto 4) con logos de banca tradicional como puente hacia finanzas descentralizadas."
+        },
+        {
+          "id": "s62",
+          "file": "62_stablecoins_finanzas_descentralizadas.png",
+          "src": "/imagenes-apoyo/dia-1/62_stablecoins_finanzas_descentralizadas.png",
+          "title": "stablecoins finanzas descentralizadas",
+          "created": "2026-04-13 21:02:53",
+          "summary": "Pregunta provocadora: qué van a comercializar los bancos al entrar en activos tokenizados y Web3."
+        },
+        {
+          "id": "s63",
+          "file": "63_stablecoins_remesas_colombia_bsl.png",
+          "src": "/imagenes-apoyo/dia-1/63_stablecoins_remesas_colombia_bsl.png",
+          "title": "stablecoins remesas colombia bsl",
+          "created": "2026-04-13 21:03:14",
+          "summary": "Listado de activos tangibles tokenizables que encajan en la narrativa bancaria (inmuebles, inventario, stablecoins, metales, etc.)."
+        },
+        {
+          "id": "s64",
+          "file": "64_desci_blockchain_cita.png",
+          "src": "/imagenes-apoyo/dia-1/64_desci_blockchain_cita.png",
+          "title": "desci blockchain cita",
+          "created": "2026-04-13 21:03:32",
+          "summary": "Activos intangibles tokenizables: patentes, marcas, relación con clientes y know-how técnico."
+        },
+        {
+          "id": "s65",
+          "file": "65_stablecoins_remesas_colombia_articulo.png",
+          "src": "/imagenes-apoyo/dia-1/65_stablecoins_remesas_colombia_articulo.png",
+          "title": "stablecoins remesas colombia articulo",
+          "created": "2026-04-13 21:05:12",
+          "summary": "Mapa infográfico del ecosistema DeFi por categorías (wallets, préstamos, DEX, stablecoins, seguros, etc.)."
+        },
+        {
+          "id": "s66",
+          "file": "66_ia_blockchain_ecosistema_convergencia.png",
+          "src": "/imagenes-apoyo/dia-1/66_ia_blockchain_ecosistema_convergencia.png",
+          "title": "ia blockchain ecosistema convergencia",
+          "created": "2026-04-13 21:05:32",
+          "summary": "Noticia sobre adopción de moneda digital en Latinoamérica; ejemplo de Bolivia y enfoque en pagos y CBDC."
+        },
+        {
+          "id": "s67",
+          "file": "67_ia_blockchain_casos_slide.png",
+          "src": "/imagenes-apoyo/dia-1/67_ia_blockchain_casos_slide.png",
+          "title": "ia blockchain casos slide",
+          "created": "2026-04-13 21:05:57",
+          "summary": "Noticia BSL sobre stablecoins y opciones para remesas en Colombia según actor del sector."
+        },
+        {
+          "id": "s68",
+          "file": "68_ia_blockchain_equilibrio_cita.png",
+          "src": "/imagenes-apoyo/dia-1/68_ia_blockchain_equilibrio_cita.png",
+          "title": "ia blockchain equilibrio cita",
+          "created": "2026-04-13 21:06:22",
+          "summary": "Organización tradicional: pirámide jerárquica de empresa (CEO, gerencia, staff) como contraste con modelos descentralizados."
+        },
+        {
+          "id": "s69",
+          "file": "69_bloque_cierre_aplicaciones_01.png",
+          "src": "/imagenes-apoyo/dia-1/69_bloque_cierre_aplicaciones_01.png",
+          "title": "bloque cierre aplicaciones 01",
+          "created": "2026-04-13 21:06:49",
+          "summary": "Diagrama de red de una DAO con validadores, usuarios, desarrolladores y capa blockchain."
+        },
+        {
+          "id": "s70",
+          "file": "70_bloque_cierre_aplicaciones_02.png",
+          "src": "/imagenes-apoyo/dia-1/70_bloque_cierre_aplicaciones_02.png",
+          "title": "bloque cierre aplicaciones 02",
+          "created": "2026-04-13 21:07:09",
+          "summary": "Noticia sobre Perú: plan de voto digital con blockchain para integridad electoral hacia elecciones 2026."
+        }
+      ]
+    },
+    {
+      "id": "preview",
+      "label": "Cierre, quiz y vista previa Día 2 / Día 3",
+      "slides": [
+        {
+          "id": "s71",
+          "file": "71_bloque_cierre_slide_01.png",
+          "src": "/imagenes-apoyo/dia-1/71_bloque_cierre_slide_01.png",
+          "title": "bloque cierre slide 01",
+          "created": "2026-04-13 21:08:24",
+          "summary": "Apartado «6. IA + blockchain» dentro de la lista de aplicaciones Web3."
+        },
+        {
+          "id": "s72",
+          "file": "72_bloque_cierre_slide_02.png",
+          "src": "/imagenes-apoyo/dia-1/72_bloque_cierre_slide_02.png",
+          "title": "bloque cierre slide 02",
+          "created": "2026-04-13 21:08:46",
+          "summary": "Comparativa en dos columnas: límites de la IA tradicional frente a IA apoyada en blockchain (transparencia, trazas, reglas claras)."
+        },
+        {
+          "id": "s73",
+          "file": "73_ia_blockchain_token2049_equilibrio.png",
+          "src": "/imagenes-apoyo/dia-1/73_ia_blockchain_token2049_equilibrio.png",
+          "title": "ia blockchain token2049 equilibrio",
+          "created": "2026-04-13 21:10:36",
+          "summary": "Texto sobre sinergia IA–blockchain y foto de charla TOKEN2049; blockchain como capa de confianza y auditoría frente a la IA."
+        },
+        {
+          "id": "s74",
+          "file": "74_slide_aplicaciones_ia_bloque_extra.png",
+          "src": "/imagenes-apoyo/dia-1/74_slide_aplicaciones_ia_bloque_extra.png",
+          "title": "slide aplicaciones IA bloque extra",
+          "created": "2026-04-13 21:12:00",
+          "summary": "Noticia de alianza NTT DATA con ecosistema NEAR: nodo validador, programa ENO y staking institucional."
+        },
+        {
+          "id": "s75",
+          "file": "75_pregunta_interactiva_publico_qr_web3.png",
+          "src": "/imagenes-apoyo/dia-1/75_pregunta_interactiva_publico_qr_web3.png",
+          "title": "pregunta interactiva publico qr web3",
+          "created": "2026-04-13 21:13:53",
+          "summary": "Pregunta tipo test para el público con QR sobre afirmaciones correctas de blockchain y Web3."
+        },
+        {
+          "id": "s76",
+          "file": "76_vista_previa_dia2_temario_stack_demo_tokenizacion.png",
+          "src": "/imagenes-apoyo/dia-1/76_vista_previa_dia2_temario_stack_demo_tokenizacion.png",
+          "title": "vista previa dia2 temario stack demo tokenizacion",
+          "created": "2026-04-13 21:17:16",
+          "summary": "Agenda resumida del día 2: para qué sirve blockchain, stack real, demo de proyecto y convergencia con IA."
+        },
+        {
+          "id": "s77",
+          "file": "77_vista_previa_dia2_detalle_extra.png",
+          "src": "/imagenes-apoyo/dia-1/77_vista_previa_dia2_detalle_extra.png",
+          "title": "vista previa dia2 detalle extra",
+          "created": "2026-04-13 21:18:50",
+          "summary": "Encuesta con QR: qué tema genera más ganas para la siguiente sesión (casos de uso, stack o demo)."
+        },
+        {
+          "id": "s78",
+          "file": "78_vista_previa_dia3_salidas_laborales_roadmap_2026.png",
+          "src": "/imagenes-apoyo/dia-1/78_vista_previa_dia3_salidas_laborales_roadmap_2026.png",
+          "title": "vista previa dia3 salidas laborales roadmap 2026",
+          "created": "2026-04-13 21:21:52",
+          "summary": "Agenda del día 3: salidas laborales, proyectos de alumnos y roadmap técnico para 2026."
+        }
+      ]
+    }
+  ]
+}

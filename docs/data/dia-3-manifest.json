@@ -1,0 +1,517 @@
+{
+  "title": "Día 3 — Hilo conductor (capturas antiguas → recientes)",
+  "sections": [
+    {
+      "id": "apertura",
+      "label": "Apertura y empleo",
+      "slides": [
+        {
+          "id": "d3-01",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 7.52.06 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%207.52.06%E2%80%AFp.m..png",
+          "title": "Día 3 — agenda",
+          "created": "2026-04-15 19:52:12",
+          "summary": "Tercer día de la formación: salidas laborales reales, proyectos de la comunidad CodeCrypto y hoja de ruta profesional validada por la trayectoria del programa. Cita sobre IA que cambia reglas y blockchain como base para construir con más transparencia."
+        },
+        {
+          "id": "d3-02",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 7.52.16 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%207.52.16%E2%80%AFp.m..png",
+          "title": "Ofertas — misiones",
+          "created": "2026-04-15 19:52:21",
+          "summary": "Bloque Salidas profesionales: tres misiones — mostrar oportunidades concretas, activar visión estratégica para posicionarse y actualizar conocimiento de forma ordenada, y enfatizar que Web2 sigue siendo base mientras se suma Web3. Frase clave: aprender Web3 no es «cambiar de trabajo» sino asegurar que el trabajo siga existiendo en los próximos años."
+        },
+        {
+          "id": "d3-03",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 7.52.26 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%207.52.26%E2%80%AFp.m..png",
+          "title": "Portal empleo Web3",
+          "created": "2026-04-15 19:52:31",
+          "summary": "Ejemplo de mercado: portal tipo WEB3 IS con decenas de miles de ofertas y miles de proyectos, filtrable por remoto, salario y habilidades. Nube de etiquetas con lenguajes (Solidity, Rust, Go…), ecosistemas (Ethereum, Solana, Polygon), herramientas (Hardhat, OpenZeppelin), roles (full stack, DevOps, seguridad) y verticales (DeFi, NFT, DAO, DevRel). Complemento: el mercado Web3 es remoto pero competitivo y exige nicho claro."
+        },
+        {
+          "id": "d3-04",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 7.54.56 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%207.54.56%E2%80%AFp.m..png",
+          "title": "Full Stack Web3",
+          "created": "2026-04-15 19:55:02",
+          "summary": "Perfil Full Stack Web3 Developer: rango salarial y experiencia típicos en ofertas internacionales; hexágonos Web2 (React, Node, TS, Docker/K8s) más Web3 Ethereum (Solidity, ethers, Foundry, Chainlink, NFT, DAO, ZK). Texto de oferta tipo: liderazgo técnico, traducción negocio–ingeniería, APIs y cultura remota."
+        },
+        {
+          "id": "d3-05",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.00.02 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.00.02%E2%80%AFp.m..png",
+          "title": "Lead Hardhat",
+          "created": "2026-04-15 20:00:07",
+          "summary": "Rol Ethereum Hardhat Lead: salario alto, remoto y enfoque en liderar el ecosistema de tooling de Hardhat (compilación, despliegue, pruebas). Base Web2: Node y TypeScript. Web3: Solidity, EVM, ethers/Web3.js, Foundry, OpenZeppelin, Chainlink, IPFS. Para estudiar: importancia de Hardhat/Foundry en el pipeline profesional EVM."
+        },
+        {
+          "id": "d3-06",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.09.32 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.09.32%E2%80%AFp.m..png",
+          "title": "Senior Rust / Stellar",
+          "created": "2026-04-15 20:09:38",
+          "summary": "Oferta Senior Software Engineer Rust (ej. Stellar): Rust + backend tradicional + exposición a contratos en varias cadenas. Comparativa visual Web2 + Web3: SQL/Node/JS/TS más Anchor, CosmWasm, Cosmos, Solana, Polkadot. Complemento: Stellar es red diferente a EVM; contrastar con perfil solo Solidity."
+        },
+        {
+          "id": "d3-07",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.11.15 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.11.15%E2%80%AFp.m..png",
+          "title": "Auditor Solana Rust",
+          "created": "2026-04-15 20:11:20",
+          "summary": "Perfil Solana Rust Auditor: seguridad, revisión de código, herramientas open source, mentalidad DeFi; experiencia en Rust y sistemas backend. Hexágonos Web2 (SQL, Node, Docker, K8s) y Web3 (Rust, Solana, Cosmos, etc.). Complemento: auditoría es carrera de alta demanda con requisitos fuertes en seguridad y criptografía aplicada."
+        }
+      ]
+    },
+    {
+      "id": "casos",
+      "label": "Casos de alumnos",
+      "slides": [
+        {
+          "id": "d3-08",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.11.40 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.11.40%E2%80%AFp.m..png",
+          "title": "Alumnos protagonistas",
+          "created": "2026-04-15 20:11:46",
+          "summary": "Mensaje institucional: los alumnos son protagonistas del salto profesional hacia blockchain, Web3 e IA; refuerza enfoque práctico y de carrera para perfiles técnicos."
+        },
+        {
+          "id": "d3-09",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.12.23 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.12.23%E2%80%AFp.m..png",
+          "title": "Antes / después",
+          "created": "2026-04-15 20:12:29",
+          "summary": "Transición a casos: misiones de mostrar transformaciones concretas y valor tras el máster; cita de formarse rodeado de referentes para acelerar la carrera."
+        },
+        {
+          "id": "d3-10",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.12.33 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.12.33%E2%80%AFp.m..png",
+          "title": "Caso Sebas",
+          "created": "2026-04-15 20:12:38",
+          "summary": "Caso Sebas: antes objetivo mudarse a Dubai sin analizar impacto familiar; después foco local, marca personal con contenido, promoción a Blockchain Leader en sector joyería y mejora salarial. Evidencia en chat: utilidad creciente del blockchain en la empresa."
+        },
+        {
+          "id": "d3-11",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.17.03 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.17.03%E2%80%AFp.m..png",
+          "title": "Caso Víctor Gracia",
+          "created": "2026-04-15 20:17:08",
+          "summary": "Caso Víctor Gracia: búsqueda de proyecto y motivación; formación práctica con proyectos simulados; en ~6 meses rol de Technical Leader; presencia en YouTube y web con foco en desarrollo blockchain y React."
+        },
+        {
+          "id": "d3-12",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.19.42 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.19.42%E2%80%AFp.m..png",
+          "title": "Caso Laurent",
+          "created": "2026-04-15 20:19:48",
+          "summary": "Caso Laurent: 20 años en seguros; veía blockchain como impacto sectorial; formación y uso de Hyperledger Fabric para proyectos; evento networking París (blockchain y seguros). Complemento: Fabric encaja en redes permisionadas y reguladas."
+        },
+        {
+          "id": "d3-13",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.21.39 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.21.39%E2%80%AFp.m..png",
+          "title": "Caso Guille",
+          "created": "2026-04-15 20:21:44",
+          "summary": "Caso Guille: objetivo trabajar en EE. UU.; fricción legal; pivot a empresas estadounidenses con base en Europa; optimización LinkedIn/GitHub; contrato en Crossmint (infra Web3), primer FE del equipo con visión fullstack JavaScript."
+        }
+      ]
+    },
+    {
+      "id": "tfm-demos",
+      "label": "TFM — demos",
+      "slides": [
+        {
+          "id": "d3-14",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.22.14 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.22.14%E2%80%AFp.m..png",
+          "title": "TFMs del máster",
+          "created": "2026-04-15 20:22:19",
+          "summary": "Puente a demos: proyectos fin de máster en Ingeniería de Sistemas Blockchain e IA presentados por alumnos."
+        },
+        {
+          "id": "d3-15",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.23.06 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.23.06%E2%80%AFp.m..png",
+          "title": "TFM aceite oliva",
+          "created": "2026-04-15 20:23:12",
+          "summary": "Proyecto fin de máster: trazabilidad del aceite de oliva — landing que explica el viaje del producto con blockchain (cadena de suministro y confianza al consumidor)."
+        },
+        {
+          "id": "d3-16",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.27.43 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.27.43%E2%80%AFp.m..png",
+          "title": "Sangre — portada",
+          "created": "2026-04-15 20:27:48",
+          "summary": "Proyecto tokenización de derivados de sangre — título Trazabilidad de la sangre; contexto sanitario y cadena de custodia."
+        },
+        {
+          "id": "d3-17",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.27.57 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.27.57%E2%80%AFp.m..png",
+          "title": "HeroChain",
+          "created": "2026-04-15 20:28:02",
+          "summary": "Plataforma HeroChain: trazabilidad en salud con blockchain; propuesta de valor (escalable, flexible, segura, personalizable); socio de confianza para rastrear donaciones. Complemento: combinar registro inmutable con privacidad (normativa médica y posibles pruebas de conocimiento cero en diseños reales)."
+        },
+        {
+          "id": "d3-18",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.30.07 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.30.07%E2%80%AFp.m..png",
+          "title": "JewelChain",
+          "created": "2026-04-15 20:30:49",
+          "summary": "Proyecto JewelChain: joyería y metales preciosos; README con etapas mina–fábrica–tienda–cliente; eventos en smart contracts; demo pública en Vercel. Nota: no copiar en apuntes claves privadas de demo; usar solo cuentas de prueba locales con precaución."
+        }
+      ]
+    },
+    {
+      "id": "master",
+      "label": "Máster: programa y equipo",
+      "slides": [
+        {
+          "id": "d3-19",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.34.24 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.34.24%E2%80%AFp.m..png",
+          "title": "Máster al detalle",
+          "created": "2026-04-15 20:34:29",
+          "summary": "Presentación del máster en ingeniería de sistemas blockchain e IA «al detalle» — estructura académica profunda frente a introductorio."
+        },
+        {
+          "id": "d3-20",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.34.33 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.34.33%E2%80%AFp.m..png",
+          "title": "Folleto 60 ECTS",
+          "created": "2026-04-15 20:34:39",
+          "summary": "Folleto del máster: título oficial, arquitecturas Web2 + Web3 + IA aplicadas a sistemas reales; comunidad hispanohablante; carga lectiva 10–15 h/semana; titulación universitaria europea (60 ECTS); duración nueve meses; logos React, Node, Ethereum, Solidity, Rust, Solana, MCP, MetaMask, IA."
+        },
+        {
+          "id": "d3-21",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.36.00 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.36.00%E2%80%AFp.m..png",
+          "title": "Equipo Claudio / José",
+          "created": "2026-04-15 20:36:06",
+          "summary": "Equipo docente (1): Claudio Briceño — dirección y CEO; telecom + máster software + blockchain; arquitecturas distribuidas, APIs, sistemas híbridos Web2/Web3/IA. José Viejo — dirección académica; 45+ años; EVM y no-EVM, buenas prácticas y modelos mentales de sistemas distribuidos."
+        },
+        {
+          "id": "d3-22",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.36.31 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.36.31%E2%80%AFp.m..png",
+          "title": "Equipo Andrés / Alfredo",
+          "created": "2026-04-15 20:36:37",
+          "summary": "Equipo docente (2): Andrés León — lead técnico avanzado e innovación; DeFi, DAOs, trazabilidad, identidad, blockchain+IA; proyectos fin de máster. Alfredo Bravo — especialista Solidity/EVM; Foundry, Hardhat, contratos robustos en producción."
+        },
+        {
+          "id": "d3-23",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.37.25 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.37.25%E2%80%AFp.m..png",
+          "title": "Carrera y soporte",
+          "created": "2026-04-15 20:37:31",
+          "summary": "Equipo docente (3): Lindsey Walker — plan de carrera, LinkedIn, marca personal y GitHub estratégico. María José Rabellino — soporte técnico y acompañamiento; ex alumna; ingeniería y experiencia en administración pública."
+        },
+        {
+          "id": "d3-24",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.38.23 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.38.23%E2%80%AFp.m..png",
+          "title": "Visión del máster",
+          "created": "2026-04-15 20:38:28",
+          "summary": "Documento de visión del máster: pasar de desarrollador Web2 a diseñador de sistemas híbridos Web2+Web3+IA listos para producción; seis aplicaciones (tokenización, trazabilidad, identidad, DAOs, DeFi, IA+blockchain); Solidity, Rust, Foundry, Hardhat; agentes de IA que interactúan con contratos."
+        },
+        {
+          "id": "d3-25",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.39.07 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.39.07%E2%80%AFp.m..png",
+          "title": "Stack base (lenguajes)",
+          "created": "2026-04-15 20:39:12",
+          "summary": "Diapositiva «tecnologías y skills»: lenguajes y ecosistemas (Solidity, Rust, TS, Node, Ethereum, Solana, Cosmos); tooling EVM (Remix, Hardhat, Foundry, OpenZeppelin, ethers, MetaMask, Chainlink); no-EVM (Cosmos SDK, Anchor, Solana)."
+        },
+        {
+          "id": "d3-26",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.39.25 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.39.25%E2%80%AFp.m..png",
+          "title": "Stack web + IA",
+          "created": "2026-04-15 20:39:31",
+          "summary": "Segunda parte del stack: frontend Web2 (React, Next, Tailwind, Rocket, Node); datos y DevOps (Vitest, Docker); IA (Claude, Vercel AI SDK, MCP, Web3.js, JSON-RPC). Nota inferior: proyectos reales en tokenización, trazabilidad, identidad, DAOs, DeFi e integraciones IA–blockchain."
+        }
+      ]
+    },
+    {
+      "id": "c1-evm",
+      "label": "C1 EVM: módulos y proyectos",
+      "slides": [
+        {
+          "id": "d3-27",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.40.01 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.40.01%E2%80%AFp.m..png",
+          "title": "C1 — EVM visión",
+          "created": "2026-04-15 20:40:07",
+          "summary": "Cuatrimestre 1 — redes de primera generación (EVM): Ethereum, Solidity y smart contracts; enfoque práctico; dApps alineadas a los seis casos de uso; seguridad desde el inicio; módulo avanzado con IA y proyecto HotelRooms con agente."
+        },
+        {
+          "id": "d3-28",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.40.13 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.40.13%E2%80%AFp.m..png",
+          "title": "Módulo 1 — EVM",
+          "created": "2026-04-15 20:40:18",
+          "summary": "Módulo 1 — EVM: diseño y desarrollo de contratos; inmersión en ejecución, gas, transacciones; Solidity y estándares ERC-20/721/1155; Foundry/Hardhat; seguridad y despliegue con buenas prácticas."
+        },
+        {
+          "id": "d3-29",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.40.22 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.40.22%E2%80%AFp.m..png",
+          "title": "Remix / Hardhat / Solidity",
+          "created": "2026-04-15 20:40:27",
+          "summary": "Temario Módulo 1 (conceptos): Ethereum, historia, redes, clientes, criptografía, wallets deterministas vs no, transacciones, contratos, tokens, oráculos y Node/web3.js."
+        },
+        {
+          "id": "d3-30",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.40.49 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.40.49%E2%80%AFp.m..png",
+          "title": "Solidity temario",
+          "created": "2026-04-15 20:40:55",
+          "summary": "Módulos 2 y 3: Remix (IDE web) y Hardhat (scripts, redes locales); introducción a Solidity, compilador, ABI, versiones, herencia; Solidity básico/intermedio/avanzado (msg.sender, block, address, OZ, dApp híbrida, DeFi)."
+        },
+        {
+          "id": "d3-31",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.40.56 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.40.56%E2%80%AFp.m..png",
+          "title": "Seguridad y ERCs",
+          "created": "2026-04-15 20:41:02",
+          "summary": "Continuación temario Solidity avanzado: seguridad (reentrancy, antipatrones), gas, testing; Foundry (Forge, Anvil, fuzzing); estándares ERC-20, ERC-721, ERC-1155 con proyectos serios más allá del coleccionismo."
+        },
+        {
+          "id": "d3-32",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.41.59 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.41.59%E2%80%AFp.m..png",
+          "title": "P1 — firmas hash",
+          "created": "2026-04-15 20:42:04",
+          "summary": "Proyecto 1 — Firma de hashes: certificación documental on-chain; Solidity + Foundry + Next + TS + Anvil; registrar, verificar integridad y auditoría de quién y cuándo. Complemento: hash + firma es patrón base de identidad y trazabilidad."
+        },
+        {
+          "id": "d3-33",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.42.41 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.42.41%E2%80%AFp.m..png",
+          "title": "P2 — DAO",
+          "created": "2026-04-15 20:42:46",
+          "summary": "Proyecto 2 — DAO y utility token: gobernanza con votación programada; token de poder; governance; meta-transacciones EIP-2771; frontend Next 15 con relayer y daemon; aprendizajes DAO y tokenización."
+        },
+        {
+          "id": "d3-34",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.43.11 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.43.11%E2%80%AFp.m..png",
+          "title": "P3 — e-commerce",
+          "created": "2026-04-15 20:43:17",
+          "summary": "Proyecto 3 — e-commerce Web3: stablecoin ERC-20, on-ramp con pasarela tradicional, pasarela de pagos; contratos para empresas, productos, carritos, facturación; dos apps Next (admin y tienda)."
+        },
+        {
+          "id": "d3-35",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.43.28 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.43.28%E2%80%AFp.m..png",
+          "title": "P4 — escrow",
+          "created": "2026-04-15 20:43:33",
+          "summary": "Proyecto 4 — escrow DeFi: intercambio seguro de ERC-20 con contrato como tercero de confianza programable; Foundry + Next 14 + MetaMask; riesgo, confianza y liquidación condicional."
+        },
+        {
+          "id": "d3-36",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.43.46 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.43.46%E2%80%AFp.m..png",
+          "title": "P5 — hotel + IA",
+          "created": "2026-04-15 20:43:52",
+          "summary": "Proyecto 5 — Hotel Rooms: reservas con NFT ERC-721, estados de habitación, agente conversacional con MCP (Claude), Next 15, MetaMask, registro híbrido SQLite + hash en cadena. Complemento: mismo hilo que la demo del día 2."
+        }
+      ]
+    },
+    {
+      "id": "c2-rust",
+      "label": "C2 Rust: módulos y proyectos",
+      "slides": [
+        {
+          "id": "d3-37",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.44.37 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.44.37%E2%80%AFp.m..png",
+          "title": "C2 — Solana / Cosmos",
+          "created": "2026-04-15 20:44:43",
+          "summary": "Cuatrimestre 2 — Solana, Cosmos y contratos en Rust: alto rendimiento, Docker, VS Code; proyectos completos en Cosmos y Solana; tokenización, trazabilidad, DeFi, automatización."
+        },
+        {
+          "id": "d3-38",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.45.01 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.45.01%E2%80%AFp.m..png",
+          "title": "C2 — enfoque práctico",
+          "created": "2026-04-15 20:45:07",
+          "summary": "Segunda parte cuatrimestre 2: especialización Cosmos SDK y SPL; salir del solo-EVM; integración con modelos de IA para análisis y orquestación."
+        },
+        {
+          "id": "d3-39",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.45.14 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.45.14%E2%80%AFp.m..png",
+          "title": "Rust — módulos 6-7",
+          "created": "2026-04-15 20:45:19",
+          "summary": "Módulos 6-7: instalación Rust, VS Code, proyectos bin/lib, workspaces, Docker; tipos, flujo, ownership, Option/Result, etc. Base para programas on-chain."
+        },
+        {
+          "id": "d3-40",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.45.38 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.45.38%E2%80%AFp.m..png",
+          "title": "P6 — API Rocket",
+          "created": "2026-04-15 20:45:43",
+          "summary": "Proyecto 6 — APIs con Rust y Rocket: backend REST para integraciones Web3; JSON, formularios, rutas; cimiento para conectar lógica off-chain con contratos y wallets."
+        },
+        {
+          "id": "d3-41",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.45.45 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.45.45%E2%80%AFp.m..png",
+          "title": "P7 — swap SPL",
+          "created": "2026-04-15 20:45:51",
+          "summary": "Proyecto 7 — token swap en Solana: DeFi con Anchor; intercambio SPL; pools, comisiones, slippage; liquidez en red de alto rendimiento."
+        },
+        {
+          "id": "d3-42",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.45.59 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.45.59%E2%80%AFp.m..png",
+          "title": "P8 — bonos deuda",
+          "created": "2026-04-15 20:46:04",
+          "summary": "Proyecto 8 — bonos deuda en Solana: SPL para stable y bonos; emisión, compra, liquidación y trazabilidad financiera programable."
+        },
+        {
+          "id": "d3-43",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.46.41 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.46.41%E2%80%AFp.m..png",
+          "title": "P9 — subastas",
+          "created": "2026-04-15 20:46:47",
+          "summary": "Proyecto 9 — subastas en Solana: lógica de puja y cierre en programa Anchor; PDAs; frontend Next/React con Phantom; mecanismos de mercado transparentes."
+        },
+        {
+          "id": "d3-44",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.47.02 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.47.02%E2%80%AFp.m..png",
+          "title": "P10 — digital twins",
+          "created": "2026-04-15 20:47:08",
+          "summary": "Proyecto 10 — Digital Twins marketplace: NFT SPL para activos industriales; agente MCP para consultas y mantenimiento; PDA; Node + MCP; Next 15 + Phantom. Complemento: gemelo digital + cadena = auditoría de activos físicos."
+        }
+      ]
+    },
+    {
+      "id": "tfm-opciones",
+      "label": "TFM y resumen C1/C2",
+      "slides": [
+        {
+          "id": "d3-45",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.47.18 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.47.18%E2%80%AFp.m..png",
+          "title": "TFM opción Ethereum",
+          "created": "2026-04-15 20:47:23",
+          "summary": "Trabajo fin de máster opción 1: Ethereum — tokenización o trazabilidad con agentes IA/MCP sobre contratos; Solidity + Foundry; Next; dos sprints; portfolio profesional."
+        },
+        {
+          "id": "d3-46",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.47.55 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.47.55%E2%80%AFp.m..png",
+          "title": "TFM opción Solana",
+          "created": "2026-04-15 20:48:01",
+          "summary": "Trabajo fin de máster opción 2: Solana — Rust + Anchor; programas, PDAs; agente que prepara instrucciones; Next + Phantom; mismo espíritu de proyecto híbrido en ecosistema no-EVM."
+        },
+        {
+          "id": "d3-47",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.48.35 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.48.35%E2%80%AFp.m..png",
+          "title": "C1 — 4,5 meses",
+          "created": "2026-04-15 20:48:41",
+          "summary": "Resumen visual cuatrimestre 1: 4,5 meses Web3 Solidity EVM; práctica técnica; proyectos con IA; proyecto final CCT1 + IA; iconos Hardhat, Foundry, Ethereum, Solidity, ethers, OZ, Chainlink, NFT, DAO."
+        },
+        {
+          "id": "d3-48",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.48.41 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.48.41%E2%80%AFp.m..png",
+          "title": "C2 — 4,5 meses",
+          "created": "2026-04-15 20:48:47",
+          "summary": "Resumen visual cuatrimestre 2: 4,5 meses Web3 Rust; proyectos + IA; proyecto final CCT2 + IA; Next, Tailwind, Rocket, rusqlite, CosmWasm, Cosmos, Solana, Docker, Rust."
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "label": "Equipo, valor y cierre",
+      "slides": [
+        {
+          "id": "d3-49",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.49.01 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.49.01%E2%80%AFp.m..png",
+          "title": "Equipo completo",
+          "created": "2026-04-15 20:49:06",
+          "summary": "Equipo docente y colaboradores en una sola lámina: roles y fotos; refuerzo de estructura organizativa del programa."
+        },
+        {
+          "id": "d3-50",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.49.31 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.49.31%E2%80%AFp.m..png",
+          "title": "C1 + bootcamp",
+          "created": "2026-04-15 20:49:37",
+          "summary": "Lámina cuatrimestre 1 con pregunta de mercado: cuánto vale un bootcamp Solidity (referencia comercial del sector, no precio del curso)."
+        },
+        {
+          "id": "d3-51",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.55.03 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.55.03%E2%80%AFp.m..png",
+          "title": "Precios bootcamps",
+          "created": "2026-04-15 20:55:08",
+          "summary": "Comparativa de referencia de mercado: bootcamps Solidity y Rust, módulo blockchain+IA; cifras orientativas en dólares. Tratar como ilustración del valor de mercado, no como precio oficial del máster."
+        },
+        {
+          "id": "d3-52",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.56.20 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.56.20%E2%80%AFp.m..png",
+          "title": "Valor ~10k",
+          "created": "2026-04-15 20:56:26",
+          "summary": "Desglose de valor acumulado de componentes (bootcamps + IA) frente a precio del máster; argumento de paquete integrado. Cifras de la diapositiva son orientativas."
+        },
+        {
+          "id": "d3-53",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.58.00 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.58.00%E2%80%AFp.m..png",
+          "title": "Condiciones evento",
+          "created": "2026-04-15 20:58:05",
+          "summary": "Mensaje de condiciones especiales para quienes siguen el evento hasta el final; transición comercial manteniendo foco técnico en el resto de apuntes."
+        },
+        {
+          "id": "d3-54",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 8.59.23 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%208.59.23%E2%80%AFp.m..png",
+          "title": "Precio especial",
+          "created": "2026-04-15 20:59:29",
+          "summary": "Precio especial del máster en el evento (cifra en la diapositiva), con opciones de financiación; logos Ethereum, Rust, Solidity, Node, React, MetaMask, MCP, IA."
+        },
+        {
+          "id": "d3-55",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 9.17.38 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%209.17.38%E2%80%AFp.m..png",
+          "title": "IA para devs",
+          "created": "2026-04-15 21:17:44",
+          "summary": "Módulo IA para desarrollo profesional: editores con IA (Cursor, Copilot), prompts eficientes; aviso de que sigue siendo imprescindible dominar lenguaje, algoritmos y comunicación. Complemento: IA acelera pero no sustituye criterio ni seguridad."
+        },
+        {
+          "id": "d3-56",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 9.18.03 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%209.18.03%E2%80%AFp.m..png",
+          "title": "Plan de carrera",
+          "created": "2026-04-15 21:18:09",
+          "summary": "Plan de carrera: módulos de desarrollo personal, marca personal, OKRs, búsqueda laboral, valores ética y liderazgo; GitHub y LinkedIn; cita sobre la importancia de la visibilidad además del stack."
+        },
+        {
+          "id": "d3-57",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 9.19.12 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%209.19.12%E2%80%AFp.m..png",
+          "title": "CC Innovation",
+          "created": "2026-04-15 21:19:18",
+          "summary": "CodeCrypto Innovation: contenido alineado con la industria actual (L2, EVM, Solana, Cosmos, agentes IA, herramientas de test y despliegue); evitar teoría desactualizada."
+        },
+        {
+          "id": "d3-58",
+          "file": "Captura de pantalla 2026-04-15 a la(s) 9.20.58 p.m..png",
+          "src": "/imagenes-apoyo/dia-3/Captura%20de%20pantalla%202026-04-15%20a%20la(s)%209.20.58%E2%80%AFp.m..png",
+          "title": "Acceso vitalicio",
+          "created": "2026-04-15 21:21:03",
+          "summary": "Cierre: acceso vitalicio al contenido y actualizaciones futuras; beneficio relevante en un campo que cambia rápido (EVM, L2, IA, normativa)."
+        }
+      ]
+    }
+  ]
+}
