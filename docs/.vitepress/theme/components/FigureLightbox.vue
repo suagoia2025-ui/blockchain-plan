@@ -1,12 +1,14 @@
 <script setup lang="ts">
-import { ref } from "vue";
+import { computed, ref } from "vue";
+import { withBase } from "vitepress";
 
-defineProps<{
+const props = defineProps<{
   src: string;
   alt: string;
   caption?: string;
 }>();
 
+const resolvedSrc = computed(() => withBase(props.src));
 const open = ref(false);
 
 function onKey(e: KeyboardEvent) {
@@ -22,7 +24,7 @@ function onKey(e: KeyboardEvent) {
       :aria-label="'Ampliar imagen: ' + alt"
       @click="open = true"
     >
-      <img class="fig__thumb" :src="src" :alt="alt" loading="lazy" />
+      <img class="fig__thumb" :src="resolvedSrc" :alt="alt" loading="lazy" />
     </button>
     <figcaption v-if="caption" class="fig__cap">{{ caption }}</figcaption>
 
@@ -38,7 +40,7 @@ function onKey(e: KeyboardEvent) {
         <button type="button" class="fig__close" aria-label="Cerrar" @click="open = false">
           ×
         </button>
-        <img class="fig__full" :src="src" :alt="alt" />
+        <img class="fig__full" :src="resolvedSrc" :alt="alt" />
       </div>
     </Teleport>
   </figure>

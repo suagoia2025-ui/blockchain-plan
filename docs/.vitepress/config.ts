@@ -4,6 +4,7 @@ export default defineConfig({
   lang: "es",
   title: "Apuntes — Web3, Blockchain e IA",
   description: "Documentación viva del curso (Markdown + piezas interactivas).",
+  base: process.env.DOCS_BASE ?? "/",
   srcDir: ".",
   cleanUrls: true,
   themeConfig: {

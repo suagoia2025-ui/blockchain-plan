@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, ref, watch } from "vue";
+import { withBase } from "vitepress";
 
 const props = withDefaults(
   defineProps<{
@@ -16,7 +17,7 @@ let mm: { destroy: () => void } | null = null;
 async function renderMap() {
   if (!svgRef.value) return;
 
-  const res = await fetch(props.src);
+  const res = await fetch(withBase(props.src));
   if (!res.ok) {
     return;
   }

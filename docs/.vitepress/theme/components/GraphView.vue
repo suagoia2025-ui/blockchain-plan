@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { Core, ElementDefinition } from "cytoscape";
 import { onMounted, onUnmounted, ref, watch } from "vue";
+import { withBase } from "vitepress";
 
 const props = withDefaults(
   defineProps<{
@@ -17,7 +18,7 @@ let cy: Core | null = null;
 async function loadAndLayout() {
   if (!root.value) return;
 
-  const res = await fetch(props.src);
+  const res = await fetch(withBase(props.src));
   if (!res.ok) {
     root.value.textContent = `No se pudo cargar ${props.src} (${res.status})`;
     return;
